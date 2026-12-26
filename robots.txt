@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kims34.github.io/jeju-family-blog/sitemap.xml
